@@ -1,0 +1,47 @@
+# KiCad temporary and lock files
+~*.kicad_*
+*.lck
+
+# KiCad backup files
+*.bak
+*.backup
+*-backup.*
+
+# KiCad cache files
+fp-info-cache
+fp-lib-table
+
+# KiCad auto-save files
+*.autosave
+
+# KiCad plot files
+*.plot
+
+# KiCad netlist files
+*.net
+
+# KiCad position files
+*.pos
+
+# KiCad 3D model cache
+*.3dshapes/
+
+# Production output (keep source files only)
+production/
+*.zip
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# IDE and editor files
+*.swp
+*.swo
+*~
+
+# Log files
+*.log
+
+# Temporary files
+*.tmp
+*.temp
